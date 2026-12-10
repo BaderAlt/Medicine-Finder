@@ -3,8 +3,7 @@ const axios = require('axios');
 const scrapeProduct = require('../scraper');
 const router = express.Router();
 
-const GOOGLE_MAPS_API_KEY = 'AIzaSyAagSOpexoL3sVwuHN2T82enFijiMMIoNo';
-// const openFdaInfo_API_KEY = 'zbLtrNOEjRy0PGfhTlK5ukGLId5qgHUquMMMmYKq'; 
+const GOOGLE_MAPS_API_KEY = process.env.GOOGLE_MAPS_API_KEY;
 
 
 router.get('/pharmacies', async (req, res) => {
