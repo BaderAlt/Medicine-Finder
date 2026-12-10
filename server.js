@@ -1,3 +1,4 @@
+require('dotenv').config(); // Load environment variables from .env
 const { MongoClient } = require('mongodb');
 const path = require('path');
 const express = require('express');
